@@ -1,0 +1,16 @@
+[project]
+name = "knn-rnn-wine-lab"
+version = "0.1.0"
+description = "KNN and Radius Neighbors on sklearn Wine dataset"
+requires-python = ">=3.12"
+dependencies = [
+  "numpy",
+  "pandas",
+  "matplotlib",
+  "scikit-learn",
+  "jupyterlab",
+  "ipykernel",
+]
+
+[tool.uv]
+# optional: uv will create/use a .venv by default when you run uv venv/uv run
