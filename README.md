@@ -29,12 +29,21 @@ The purpose of this lab is to compare **K-Nearest Neighbors (KNN)** and **Radius
 - Trained using the training set and evaluated using the test set.
 - Recorded accuracy for each k value.
 
+**Screenshot :**
+- ![K-nearest](screenshots/k_nearest.png)
+---
+
 ### Step 3: Implement Radius Neighbors (RNN)
 - Tested Radius Neighbors with radii **350, 400, 450, 500, 550, 600** (converted to **3.5, 4.0, 4.5, 5.0, 5.5, 6.0**).
 - Used `StandardScaler` for the same reason (distance-based model).
 - Trained using the training set and evaluated using the test set.
 - Recorded accuracy for each radius value.
 - Used `outlier_label = -1` to handle cases where a point has no neighbors within the radius.
+
+
+**Screenshot :**
+- ![RNN](screenshots/rnn.png)
+---
 
 ### Step 4: Visualize and Compare Results
 - Plotted accuracy trend for different k values in KNN.
@@ -48,6 +57,14 @@ The purpose of this lab is to compare **K-Nearest Neighbors (KNN)** and **Radius
 - k = 11, 15, 21 → accuracy **1.0**
 - Best KNN: **k = 11**, accuracy **1.0**
 - Insight: Increasing k to a moderate value improved stability and reduced the effect of noisy points.
+
+
+
+**Screenshot :**
+- ![KNN Accuracy](screenshots/knn_accuracy.png)
+- ![RNN Accuracy](screenshots/rnn_accuracy.png)
+- ![Compare Result](screenhots/compare_result.png)
+---
 
 ### RNN Results
 - radius = 3.5 → accuracy **0.9722** (best)
